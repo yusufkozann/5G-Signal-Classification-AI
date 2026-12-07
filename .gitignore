@@ -1,16 +1,29 @@
-# Python gereksiz dosyalari
+# Python artifacts
 __pycache__/
 *.py[cod]
+*$py.class
+*.egg-info/
+build/
+dist/
+.pytest_cache/
+.venv/
 venv/
 .env
 
-# VS Code ayarlari
+# IDE & Notebooks
 .vscode/
+.idea/
+.ipynb_checkpoints/
 
-# Dataset (ETİK KURAL: Lisanslı veriyi yüklemiyoruz)
+# Datasets (RadioML2016.10a is licensed externally; do not commit raw dataset files)
 *.pkl
 *.tar.bz2
+*.hdf5
+data/raw/
 RML2016.10a_dict.pkl
 
-# Büyük Model Dosyalari (İsteğe bağlı, 100MB üstüyse github hata verir)
+# Model weights & generated run artifacts
 *.h5
+*.keras
+outputs/
+artifacts/
